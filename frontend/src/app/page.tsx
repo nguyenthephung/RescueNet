@@ -18,6 +18,17 @@ export default function HomePage() {
 
   useEffect(() => {
     dispatch(loadLanguageFromStorage());
+
+    // Prevent white rubber-band flash on dark landing canvas
+    const prevHtmlBg = document.documentElement.style.backgroundColor;
+    const prevBodyBg = document.body.style.backgroundColor;
+    document.documentElement.style.backgroundColor = '#090A0D';
+    document.body.style.backgroundColor = '#090A0D';
+
+    return () => {
+      document.documentElement.style.backgroundColor = prevHtmlBg;
+      document.body.style.backgroundColor = prevBodyBg;
+    };
   }, [dispatch]);
 
   return (
