@@ -1,19 +1,36 @@
 'use client';
 
 import { useEffect } from 'react';
-import { useRouter } from 'next/navigation';
+import { useAppDispatch } from '@/store';
+import { loadLanguageFromStorage } from '@/store/slices/languageSlice';
+import {
+  LandingNavbar,
+  HeroSection,
+  StoriesAndArchSection,
+  NotificationsAndFeaturesSection,
+  LiveTrackingDomeSection,
+  MissionDomeSection,
+  LandingFooter,
+} from '@/components/landing';
 
-export default function Home() {
-  const router = useRouter();
+export default function HomePage() {
+  const dispatch = useAppDispatch();
 
   useEffect(() => {
-    // Redirect to emergency page on initial load
-    router.push('/emergency');
-  }, [router]);
+    dispatch(loadLanguageFromStorage());
+  }, [dispatch]);
 
   return (
-    <div className="flex items-center justify-center min-h-screen">
-      <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-primary-600"></div>
+    <div className="min-h-screen bg-[#090A0D] text-white selection:bg-blue-600 selection:text-white overflow-x-hidden">
+      <LandingNavbar />
+      <main>
+        <HeroSection />
+        <StoriesAndArchSection />
+        <NotificationsAndFeaturesSection />
+        <LiveTrackingDomeSection />
+        <MissionDomeSection />
+      </main>
+      <LandingFooter />
     </div>
   );
 }

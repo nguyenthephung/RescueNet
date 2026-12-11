@@ -4,8 +4,8 @@ import "leaflet/dist/leaflet.css";
 import { ReduxProvider } from "@/store/ReduxProvider";
 
 export const metadata: Metadata = {
-  title: "RescueNet - Professional Next.js Application",
-  description: "Built with Next.js 15, React, TypeScript, and TailwindCSS",
+  title: "RescueNet - Real-Time Community Emergency Response",
+  description: "Send 3-second SOS alerts, share live GPS via WebSocket, and track emergency dispatch in real time.",
 };
 
 export default function RootLayout({
