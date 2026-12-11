@@ -41,7 +41,7 @@ export function MissionDomeSection() {
         {/* Background Editorial Responder Portrait */}
         <div className="absolute inset-0">
           <img
-            src="/images/landing/responder-dome.jpg"
+            src="/images/landing/responder-dome.webp"
             alt="Emergency medical responder"
             className="w-full h-full object-cover object-top sm:object-right opacity-85"
           />

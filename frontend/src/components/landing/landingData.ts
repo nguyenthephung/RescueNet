@@ -38,7 +38,7 @@ export const STORY_ITEMS: StoryItem[] = [
       vi: 'Người dân kích hoạt SOS đếm ngược 3 giây, hệ thống tự động gửi tọa độ GPS (±10m) và điều phối đội y tế gần nhất tới trong 5 phút.',
       en: 'Citizen triggered the 3-second SOS countdown; GPS coordinates (±10m) were streamed live via WebSocket to dispatch medical responders in 5 minutes.',
     },
-    image: '/images/landing/hero-rescue.jpg',
+    image: '/images/landing/hero-rescue.webp',
   },
   {
     id: 'fire',
@@ -59,7 +59,7 @@ export const STORY_ITEMS: StoryItem[] = [
       vi: 'Tải lên tối đa 3 ảnh/video hiện trường ngay khi gửi SOS giúp lực lượng PCCC đánh giá quy mô đám cháy trước khi tiếp cận.',
       en: 'Up to 3 scene photos/videos attached directly to the SOS request helped fire crews assess severity before arriving on site.',
     },
-    image: '/images/landing/live-incident.jpg',
+    image: '/images/landing/live-incident.webp',
   },
   {
     id: 'flood',
@@ -80,7 +80,7 @@ export const STORY_ITEMS: StoryItem[] = [
       vi: 'Ngay cả khi chỉ xác thực nhanh qua SMS OTP, vị trí người gặp nạn vẫn được cập nhật mỗi 5 giây trên bản đồ Leaflet thời gian thực.',
       en: 'With quick SMS OTP verification, the victim’s location updates every 5 seconds on the real-time Leaflet dispatch map.',
     },
-    image: '/images/landing/skyline.jpg',
+    image: '/images/landing/skyline.webp',
   },
   {
     id: 'security',
@@ -101,7 +101,7 @@ export const STORY_ITEMS: StoryItem[] = [
       vi: 'Kích hoạt cảnh báo an ninh nhanh chóng, theo dõi trạng thái đội ứng cứu từ lúc tiếp nhận đến khi hoàn tất hoặc báo "Tôi đã an toàn".',
       en: 'Instant security alert dispatch with live status updates from assignment through arrival or one-tap "I\'m Okay" resolution.',
     },
-    image: '/images/landing/responder-dome.jpg',
+    image: '/images/landing/responder-dome.webp',
   },
   {
     id: 'accident',
@@ -122,7 +122,7 @@ export const STORY_ITEMS: StoryItem[] = [
       vi: 'Người đi đường có thể gửi yêu cầu cấp cứu ẩn danh (Cấp 0) chỉ bằng quyền truy cập GPS, kèm bảo vệ chống spam theo thiết bị.',
       en: 'Bystanders can submit an anonymous Level-0 SOS using GPS alone, protected by device-level anti-spam rate limiting.',
     },
-    image: '/images/roles/citizen.jpg',
+    image: '/images/landing/citizen-thumb.webp',
   },
 ];
 
@@ -144,7 +144,7 @@ export const DISPATCH_STAGES: DispatchStage[] = [
     title: { vi: 'Đám cháy tầng 3 · Đã tiếp nhận SOS', en: 'Three-Alarm Fire · SOS Received' },
     eta: '10 min',
     detail: { vi: 'Tọa độ GPS ±12m đã gửi tới trung tâm', en: 'GPS ±12m synced to dispatch center' },
-    image: '/images/landing/live-incident.jpg',
+    image: '/images/landing/live-incident.webp',
   },
   {
     id: 'assigned',
@@ -153,7 +153,7 @@ export const DISPATCH_STAGES: DispatchStage[] = [
     title: { vi: 'Đội cứu hộ #114 đã nhận nhiệm vụ', en: 'Rescue Unit #114 Assigned' },
     eta: '7 min',
     detail: { vi: 'Đang chuẩn bị trang thiết bị PCCC & y tế', en: 'Fire & medical gear mobilized' },
-    image: '/images/landing/hero-rescue.jpg',
+    image: '/images/landing/hero-rescue.webp',
   },
   {
     id: 'on_route',
@@ -162,7 +162,7 @@ export const DISPATCH_STAGES: DispatchStage[] = [
     title: { vi: 'Đội cứu hộ đang trên đường đến', en: 'Response Team En Route' },
     eta: '5 min',
     detail: { vi: 'WebSocket đang phát vị trí mỗi 5 giây', en: 'WebSocket streaming location every 5s' },
-    image: '/images/landing/skyline.jpg',
+    image: '/images/landing/skyline.webp',
   },
   {
     id: 'arrived',
@@ -171,7 +171,7 @@ export const DISPATCH_STAGES: DispatchStage[] = [
     title: { vi: 'Lực lượng cứu hộ đã có mặt tại hiện trường', en: 'Responders Arrived On Scene' },
     eta: '0 min',
     detail: { vi: 'Sẵn sàng xác nhận "Tôi đã an toàn"', en: 'Ready for "I\'m Okay" confirmation' },
-    image: '/images/landing/responder-dome.jpg',
+    image: '/images/landing/responder-dome.webp',
   },
 ];
 

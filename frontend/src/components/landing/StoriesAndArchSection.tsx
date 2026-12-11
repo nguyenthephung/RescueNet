@@ -144,7 +144,7 @@ export function StoriesAndArchSection() {
             className="absolute inset-0"
           >
             <img
-              src="/images/landing/skyline.jpg"
+              src="/images/landing/skyline.webp"
               alt="RescueNet Night City Skyline"
               className="w-full h-full object-cover object-center opacity-85"
             />

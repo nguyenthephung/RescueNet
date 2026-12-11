@@ -109,8 +109,10 @@ export default function EmergencyPage() {
           });
         },
         (error) => {
-          setLocationError(t('location.error'));
-          console.error('Location error:', error.message || 'Unknown error', error.code);
+          setLocationError(
+            error.code === 1 ? t('location.denied') : t('location.error')
+          );
+          console.warn('Location unavailable:', error.message || 'Unknown error', error.code);
         },
         {
           enableHighAccuracy: true,
@@ -131,7 +133,7 @@ export default function EmergencyPage() {
             });
           },
           (error) => {
-            console.error('Location watch error:', error.message || 'Unknown error');
+            console.warn('Location watch unavailable:', error.message || 'Unknown error', error.code);
           },
           {
             enableHighAccuracy: true,

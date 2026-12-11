@@ -66,7 +66,7 @@ export function NotificationsAndFeaturesSection() {
         {/* Subtle night street backdrop strip */}
         <div className="absolute inset-x-0 top-0 h-56 overflow-hidden pointer-events-none">
           <img
-            src="/images/landing/skyline.jpg"
+            src="/images/landing/skyline.webp"
             alt=""
             className="w-full h-full object-cover object-bottom opacity-20 blur-[1px]"
           />
@@ -89,7 +89,7 @@ export function NotificationsAndFeaturesSection() {
               className="hidden sm:flex absolute -left-24 -top-6 w-11 h-11 rounded-full border-2 border-emerald-400 overflow-hidden shadow-[0_0_24px_rgba(52,211,153,0.45)] bg-neutral-800"
             >
               <img
-                src="/images/roles/citizen.jpg"
+                src="/images/landing/citizen-thumb.webp"
                 alt="Citizen responder"
                 className="w-full h-full object-cover"
               />
